@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hemline: twelve popular outfits, explained</title>
+<meta name="description" content="A lookbook of popular outfits, from streetwear and smart casual to old money, Y2K and shalwar kameez, with styling tips for each.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('hemline-theme');if(t||matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme=t||'dark'}catch(e){}</script>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/" aria-label="Hemline, home"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 8.5a3 3 0 1 1 4.2 2.8c-.8.4-1.2 1-1.2 1.9v1.3"/><path d="M16 14.5 3.5 23.2c-.9.6-.5 2 .6 2h23.8c1.1 0 1.5-1.4.6-2Z"/></svg>Hemline</a>
+    <button class="icon-btn menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/" aria-current="page">Showroom</a></li>
+        <li><a href="/#lookbook">Lookbook</a></li>
+        <li><a href="/about.html">About</a></li>
+      </ul>
+      <button class="icon-btn theme-toggle" aria-label="Switch to dark mode"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="theme-label">Dark</span></button>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="hero" aria-label="Showroom">
+  <div class="wrap">
+    <div>
+      <span class="cat">The lookbook</span>
+      <h1>Twelve outfits everyone is wearing.</h1>
+      <p class="lead">From streetwear to shalwar kameez: what goes into each look, where it came from, when to wear it and how to style it.</p>
+      <div class="actions">
+        <a class="btn" href="#lookbook">Browse the lookbook</a>
+        <a class="btn btn--ghost" href="/about.html">How this site works</a>
+      </div>
+    </div>
+    <div class="showroom" id="showroom">
+      <div class="photo"></div>
+      <div class="showroom__bar">
+        <div>
+          <h2><a data-name href="#lookbook">Loading</a></h2>
+          <p data-meta></p>
+        </div>
+        <div class="showroom__ctrl">
+          <button class="icon-btn" type="button" data-step="-1" aria-label="Previous outfit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <span class="count" data-count aria-live="polite"></span>
+          <button class="icon-btn" type="button" data-step="1" aria-label="Next outfit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="lookbook" id="lookbook" aria-labelledby="lookbook-title">
+  <div class="wrap">
+    <div class="lookbook__head">
+      <div>
+        <h2 id="lookbook-title">The lookbook</h2>
+        <p>Pick a style or search for a piece, like "blazer" or "boots".</p>
+      </div>
+      <label class="search"><span class="sr-only">Search outfits</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="search" type="search" placeholder="Search outfits or pieces" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by style"></div>
+    <p class="status" id="status" aria-live="polite"></p>
+    <ul class="grid" id="grid"></ul>
+    <noscript><p>Turn on JavaScript to browse the lookbook.</p></noscript>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Hemline: a lookbook of popular outfits. &copy; <span id="year">2026</span></span>
+  </div>
+</footer>
+<script src="/js/data.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>
